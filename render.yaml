@@ -1,0 +1,8 @@
+type: web
+name: lolvs-signaling
+env: node
+region: singapore
+plan: free
+buildCommand: npm install
+startCommand: node server.js
+healthCheckPath: /
